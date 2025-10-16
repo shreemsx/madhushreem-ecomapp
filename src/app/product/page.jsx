@@ -3,33 +3,23 @@
 import React, { useEffect } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { addProduct, updateProduct } from "../redux/Sliceproduct";
-import watchImage from "../assets/watch.png";
-import airpodsImage from "../assets/airpods.png";
-import headphoneImage from "../assets/headphone.png";
-import cameraImage from "../assets/camera.png";
-import usbchubImage from "../assets/usb-c-hub.png";
-import graphicsTabletImage from "../assets/graphicstablet.png";
-import monitorImage from "../assets/monitor.png";
-import tabletImage from "../assets/tablet.png";
-import mechanicalImage from "../assets/mechanicalkeyboard.png";
-import externalHardDriveImage from "../assets/externelharddrive.png";
 
 function Product() {
   const products = useSelector((state) => state.products);
   const dispatch = useDispatch();
   
-  // Initial product data
+  // Initial product data with paths to images in public directory
   const initialProducts = [
-    { id: 1, name: "Smart Watch", image: watchImage, count: 0, price: 299 },
-    { id: 2, name: "Wireless Earbuds", image: airpodsImage, count: 0, price: 149 },
-    { id: 3, name: "Headphones", image: headphoneImage, count: 0, price: 199 },
-    { id: 4, name: "Digital Camera", image: cameraImage, count: 0, price: 899 },
-    { id: 5, name: "Tablet", image: tabletImage, count: 0, price: 499 },
-    { id: 6, name: "External Hard Drive", image: externalHardDriveImage, count: 0, price: 89 },
-    { id: 7, name: "Mechanical Keyboard", image: mechanicalImage, count: 0, price: 129 },
-    { id: 8, name: "Monitor", image: monitorImage, count: 0, price: 299 },
-    { id: 9, name: "Graphics Tablet", image: graphicsTabletImage, count: 0, price: 199 },
-    { id: 10, name: "USB-C Hub", image: usbchubImage, count: 0, price: 59 }
+    { id: 1, name: "Smart Watch", image: "/images/watch.png", count: 0, price: 299 },
+    { id: 2, name: "Wireless Earbuds", image: "/images/airpods.png", count: 0, price: 149 },
+    { id: 3, name: "Headphones", image: "/images/headphone.png", count: 0, price: 199 },
+    { id: 4, name: "Digital Camera", image: "/images/camera.png", count: 0, price: 899 },
+    { id: 5, name: "Tablet", image: "/images/tablet.png", count: 0, price: 499 },
+    { id: 6, name: "External Hard Drive", image: "/images/externelharddrive.png", count: 0, price: 89 },
+    { id: 7, name: "Mechanical Keyboard", image: "/images/mechanicalkeyboard.png", count: 0, price: 129 },
+    { id: 8, name: "Monitor", image: "/images/monitor.png", count: 0, price: 299 },
+    { id: 9, name: "Graphics Tablet", image: "/images/graphicstablet.png", count: 0, price: 199 },
+    { id: 10, name: "USB-C Hub", image: "/images/usb-c-hub.png", count: 0, price: 59 }
   ];
 
   // Initialize products in Redux store if empty
